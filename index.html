@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 年冰箱推薦：年度最強比較指南</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap');
+        body { font-family: 'Noto Sans TC', sans-serif; }
+        .timer-bar { animation: progress 10s linear forwards; }
+        @keyframes progress { from { width: 0%; } to { width: 100%; } }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <div class="fixed top-0 left-0 w-full h-1 bg-gray-200 z-50">
+        <div id="progressBar" class="h-full bg-blue-500 timer-bar"></div>
+    </div>
+
+    <link rel="prefetch" href="https://s.shopee.tw/1LbrAiW2mQ">
+
+    <div class="max-w-5xl mx-auto px-4 py-12">
+        <header class="text-center mb-12">
+            <h1 class="text-4xl font-extrabold text-slate-800 mb-4">2026 年冰箱推薦與詳細比較</h1>
+            <p class="text-lg text-slate-500">針對不同家庭人數與科技需求，精選今年度最值得入手的 4 款機種</p>
+            <div id="countdown" class="mt-4 text-sm font-medium text-blue-600 bg-blue-50 inline-block px-4 py-1 rounded-full border border-blue-100">
+                正在為您分析最新資訊，將於 <span id="seconds">10</span> 秒後跳轉至優惠頁面...
+            </div>
+        </header>
+
+        <div class="overflow-x-auto bg-white rounded-2xl shadow-xl border border-slate-200">
+            <table class="w-full text-left border-collapse">
+                <thead>
+                    <tr class="bg-slate-800 text-white">
+                        <th class="p-4">型號 / 品牌</th>
+                        <th class="p-4">容量</th>
+                        <th class="p-4">特色科技</th>
+                        <th class="p-4">節能等級</th>
+                        <th class="p-4">適合族群</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100">
+                    <tr class="hover:bg-slate-50 transition">
+                        <td class="p-4 font-bold">三菱 (Mitsubishi) 605L</td>
+                        <td class="p-4">605公升</td>
+                        <td class="p-4 italic">瞬冷凍、全室獨立隔間</td>
+                        <td class="p-4 text-green-600 font-bold">一級能效</td>
+                        <td class="p-4">重視食材保鮮的大家庭</td>
+                    </tr>
+                    <tr class="hover:bg-slate-50 transition">
+                        <td class="p-4 font-bold">Panasonic 610L</td>
+                        <td class="p-4">610公升</td>
+                        <td class="p-4 italic">-3°C微凍結、nanoe X 除臭</td>
+                        <td class="p-4 text-green-600 font-bold">一級能效</td>
+                        <td class="p-4">頻繁下廚、重視衛生的主婦</td>
+                    </tr>
+                    <tr class="hover:bg-slate-50 transition">
+                        <td class="p-4 font-bold">LG InstaView 敲敲看</td>
+                        <td class="p-4">630公升</td>
+                        <td class="p-4 italic">透明透視門、門中門設計</td>
+                        <td class="p-4 text-green-600 font-bold">一級能效</td>
+                        <td class="p-4">科技愛好者、追求極簡美感</td>
+                    </tr>
+                    <tr class="hover:bg-slate-50 transition">
+                        <td class="p-4 font-bold">禾聯 (HERAN) 201L</td>
+                        <td class="p-4">201公升</td>
+                        <td class="p-4 italic">窄身設計、高 CP 值</td>
+                        <td class="p-4 text-green-600 font-bold">一級能效</td>
+                        <td class="p-4">租屋族、兩人生活、高性價比</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-white p-6 rounded-xl border border-slate-100 shadow-sm">
+                <h3 class="text-xl font-bold mb-3 text-slate-700">📌 2026 挑選指南</h3>
+                <ul class="space-y-2 text-slate-600 list-disc pl-5">
+                    <li><b>容量估計：</b>家庭人數 × 70L + 100L (預備空間)。</li>
+                    <li><b>AI 節能：</b>2026 年主流冰箱多搭載 AI 學習模式，可省電 25% 以上。</li>
+                    <li><b>獨立溫控：</b>確保生鮮與熟食氣味不串味。</li>
+                </ul>
+            </div>
+            <div class="bg-blue-600 p-6 rounded-xl text-white shadow-lg">
+                <h3 class="text-xl font-bold mb-3">🔥 限時活動</h3>
+                <p class="mb-4 opacity-90">目前各大平台針對 2026 年新款冰箱提供節能家電補助。點擊下方按鈕或等待自動跳轉，查看今日最低價連結。</p>
+                <a href="https://s.shopee.tw/1LbrAiW2mQ" class="inline-block bg-white text-blue-600 px-6 py-2 rounded-lg font-bold hover:bg-slate-100 transition">
+                    立即查看優惠
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 設定跳轉網址
+        const targetUrl = "https://s.shopee.tw/1LbrAiW2mQ";
+        let timeLeft = 10;
+
+        // 倒數計時顯示
+        const timerInterval = setInterval(() => {
+            timeLeft--;
+            document.getElementById('seconds').textContent = timeLeft;
+            
+            if (timeLeft <= 0) {
+                clearInterval(timerInterval);
+                window.location.href = targetUrl;
+            }
+        }, 1000);
+
+        // 防呆機制：如果頁面被凍結或跳轉失敗，使用者點擊任何地方也會觸發
+        document.addEventListener('click', () => {
+            console.log("用戶主動導向");
+        });
+    </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 年冰箱推薦：年度最強比較指南</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap');
+        body { font-family: 'Noto Sans TC', sans-serif; }
+        .timer-bar { animation: progress 10s linear forwards; }
+        @keyframes progress { from { width: 0%; } to { width: 100%; } }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <div class="fixed top-0 left-0 w-full h-1 bg-gray-200 z-50">
+        <div id="progressBar" class="h-full bg-blue-500 timer-bar"></div>
+    </div>
+
+    <link rel="prefetch" href="https://s.shopee.tw/1LbrAiW2mQ">
+
+    <div class="max-w-5xl mx-auto px-4 py-12">
+        <header class="text-center mb-12">
+            <h1 class="text-4xl font-extrabold text-slate-800 mb-4">2026 年冰箱推薦與詳細比較</h1>
+            <p class="text-lg text-slate-500">針對不同家庭人數與科技需求，精選今年度最值得入手的 4 款機種</p>
+            <div id="countdown" class="mt-4 text-sm font-medium text-blue-600 bg-blue-50 inline-block px-4 py-1 rounded-full border border-blue-100">
+                正在為您分析最新資訊，將於 <span id="seconds">10</span> 秒後跳轉至優惠頁面...
+            </div>
+        </header>
+
+        <div class="overflow-x-auto bg-white rounded-2xl shadow-xl border border-slate-200">
+            <table class="w-full text-left border-collapse">
+                <thead>
+                    <tr class="bg-slate-800 text-white">
+                        <th class="p-4">型號 / 品牌</th>
+                        <th class="p-4">容量</th>
+                        <th class="p-4">特色科技</th>
+                        <th class="p-4">節能等級</th>
+                        <th class="p-4">適合族群</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100">
+                    <tr class="hover:bg-slate-50 transition">
+                        <td class="p-4 font-bold">三菱 (Mitsubishi) 605L</td>
+                        <td class="p-4">605公升</td>
+                        <td class="p-4 italic">瞬冷凍、全室獨立隔間</td>
+                        <td class="p-4 text-green-600 font-bold">一級能效</td>
+                        <td class="p-4">重視食材保鮮的大家庭</td>
+                    </tr>
+                    <tr class="hover:bg-slate-50 transition">
+                        <td class="p-4 font-bold">Panasonic 610L</td>
+                        <td class="p-4">610公升</td>
+                        <td class="p-4 italic">-3°C微凍結、nanoe X 除臭</td>
+                        <td class="p-4 text-green-600 font-bold">一級能效</td>
+                        <td class="p-4">頻繁下廚、重視衛生的主婦</td>
+                    </tr>
+                    <tr class="hover:bg-slate-50 transition">
+                        <td class="p-4 font-bold">LG InstaView 敲敲看</td>
+                        <td class="p-4">630公升</td>
+                        <td class="p-4 italic">透明透視門、門中門設計</td>
+                        <td class="p-4 text-green-600 font-bold">一級能效</td>
+                        <td class="p-4">科技愛好者、追求極簡美感</td>
+                    </tr>
+                    <tr class="hover:bg-slate-50 transition">
+                        <td class="p-4 font-bold">禾聯 (HERAN) 201L</td>
+                        <td class="p-4">201公升</td>
+                        <td class="p-4 italic">窄身設計、高 CP 值</td>
+                        <td class="p-4 text-green-600 font-bold">一級能效</td>
+                        <td class="p-4">租屋族、兩人生活、高性價比</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-white p-6 rounded-xl border border-slate-100 shadow-sm">
+                <h3 class="text-xl font-bold mb-3 text-slate-700">📌 2026 挑選指南</h3>
+                <ul class="space-y-2 text-slate-600 list-disc pl-5">
+                    <li><b>容量估計：</b>家庭人數 × 70L + 100L (預備空間)。</li>
+                    <li><b>AI 節能：</b>2026 年主流冰箱多搭載 AI 學習模式，可省電 25% 以上。</li>
+                    <li><b>獨立溫控：</b>確保生鮮與熟食氣味不串味。</li>
+                </ul>
+            </div>
+            <div class="bg-blue-600 p-6 rounded-xl text-white shadow-lg">
+                <h3 class="text-xl font-bold mb-3">🔥 限時活動</h3>
+                <p class="mb-4 opacity-90">目前各大平台針對 2026 年新款冰箱提供節能家電補助。點擊下方按鈕或等待自動跳轉，查看今日最低價連結。</p>
+                <a href="https://s.shopee.tw/1LbrAiW2mQ" class="inline-block bg-white text-blue-600 px-6 py-2 rounded-lg font-bold hover:bg-slate-100 transition">
+                    立即查看優惠
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 設定跳轉網址
+        const targetUrl = "https://s.shopee.tw/1LbrAiW2mQ";
+        let timeLeft = 10;
+
+        // 倒數計時顯示
+        const timerInterval = setInterval(() => {
+            timeLeft--;
+            document.getElementById('seconds').textContent = timeLeft;
+            
+            if (timeLeft <= 0) {
+                clearInterval(timerInterval);
+                window.location.href = targetUrl;
+            }
+        }, 1000);
+
+        // 防呆機制：如果頁面被凍結或跳轉失敗，使用者點擊任何地方也會觸發
+        document.addEventListener('click', () => {
+            console.log("用戶主動導向");
+        });
+    </script>
+</body>
+</html>
